@@ -1,0 +1,6 @@
+# El proyecto usa SOLO la biblioteca estándar de Python 3.10 o superior:
+#   sqlite3, csv, argparse, dataclasses, pathlib, unittest
+# No hay que instalar nada con pip para ejecutarlo.
+#
+# (Opcional) Para regenerar el PDF del documento teórico se usa Pandoc +
+# XeLaTeX, que son programas del sistema, no librerías de Python.

@@ -1,0 +1,4 @@
+id_lote_insumo,id_insumo,codigo_proveedor_lote,proveedor,fecha_recepcion,cantidad_disponible
+1,1,VID-2026-01,Vidrios del Centro,2026-10-01,40.00
+2,2,NIT-2026-09,Químicos Michoacán,2026-10-05,4.00
+3,3,LAC-2026-14,Pinturas Artesanales SA,2026-10-10,25.00

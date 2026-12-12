@@ -1,0 +1,6 @@
+id_artesano,codigo_artesano,nombre,apellido,especialidad,fecha_ingreso,activo
+1,JM01,José,Martínez,Soplado,2021-03-15,1
+2,ML02,María,López,Plateado,2022-06-01,1
+3,CR03,Carlos,Ramírez,Pintado,2020-09-10,1
+4,AG04,Ana,Gómez,Decorado,2023-01-20,1
+5,LP05,Luis,Pérez,Corte/Empaque,2021-11-05,1

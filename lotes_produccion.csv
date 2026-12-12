@@ -1,0 +1,4 @@
+id_lote,codigo_lote,id_modelo,fecha_inicio,fecha_fin,cantidad_inicial,estado
+1,261101-E08-JM-L01,1,2026-11-01 08:00:00,2026-11-02 16:00:00,100,Completado
+2,261102-E10-JM-L02,2,2026-11-02 08:30:00,2026-11-04 17:00:00,80,Completado
+3,261110-E06-JM-L03,3,2026-11-10 09:00:00,,120,En Proceso

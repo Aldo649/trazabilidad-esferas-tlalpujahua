@@ -1,0 +1,8 @@
+id_detalle,id_inspeccion,id_defecto,cantidad_afectada,accion_tomada
+1,1,1,5,Descarte (Merma)
+2,2,2,3,Descarte (Merma)
+3,2,2,2,Retrabajo
+4,3,3,2,Retrabajo
+5,5,5,2,Descarte (Merma)
+6,7,1,8,Descarte (Merma)
+7,8,2,4,Descarte (Merma)

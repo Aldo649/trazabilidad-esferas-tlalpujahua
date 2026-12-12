@@ -1,0 +1,7 @@
+id_defecto,nombre_defecto,severidad,id_etapa_origen
+1,Vidrio demasiado delgado,Crítico,1
+2,Manchas negras de plata,Mayor,2
+3,Escurrimiento de laca,Menor,3
+4,Diamantina desprendida,Menor,4
+5,Cuello astillado,Crítico,5
+6,Caja fracturada,Mayor,6

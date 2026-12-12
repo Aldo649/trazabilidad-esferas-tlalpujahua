@@ -1,0 +1,7 @@
+id_etapa,orden_etapa,nombre_etapa,descripcion_control
+1,1,Soplado,Calibrador de diámetro y revisión de grosor a contraluz
+2,2,Plateado,Cobertura interna homogénea de nitrato de plata
+3,3,Pintado,Igualación de tono contra muestra patrón
+4,4,Decorado,Fijación de diamantina y simetría de trazo
+5,5,Corte y Casquillo,Corte limpio de caña y prueba de tirón de arillo
+6,6,Empaque,"Conteo exacto, separadores y etiqueta de lote"
